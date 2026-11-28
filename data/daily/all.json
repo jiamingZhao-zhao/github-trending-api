@@ -2,347 +2,37 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 06 Aug 2026 11:23:47 GMT",
+  "pubDate": "Sat, 28 Nov 2026 20:25:43 GMT",
   "items": [
     {
-      "title": "TencentCloud/TencentDB-Agent-Memory",
-      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "15,628",
-      "forks": "1,407",
-      "addStars": "1,892",
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "27,149",
+      "forks": "2,809",
+      "addStars": "1,372",
       "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/95488710?s=40&v=4",
-          "name": "Maxwell-Code07",
-          "url": "https://github.com/Maxwell-Code07"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/277734672?s=40&v=4",
-          "name": "Yuntong8888",
-          "url": "https://github.com/Yuntong8888"
-        }
-      ]
-    },
-    {
-      "title": "addyosmani/agent-skills",
-      "url": "https://github.com/addyosmani/agent-skills",
-      "description": "Production-grade engineering skills for AI coding agents.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "82,297",
-      "forks": "8,844",
-      "addStars": "226",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/110953?s=40&v=4",
-          "name": "addyosmani",
-          "url": "https://github.com/addyosmani"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1307927?s=40&v=4",
-          "name": "nucliweb",
-          "url": "https://github.com/nucliweb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/27234034?s=40&v=4",
-          "name": "federicobartoli",
-          "url": "https://github.com/federicobartoli"
-        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/103351705?s=40&v=4",
-          "name": "dj2313",
-          "url": "https://github.com/dj2313"
-        }
-      ]
-    },
-    {
-      "title": "cloudflare/computer",
-      "url": "https://github.com/cloudflare/computer",
-      "description": "Give your agent a computer 👾",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "4,310",
-      "forks": "209",
-      "addStars": "891",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/263346377?s=40&v=4",
-          "name": "aron-cf",
-          "url": "https://github.com/aron-cf"
+          "avatar": "https://avatars.githubusercontent.com/u/66463177?s=40&v=4",
+          "name": "injectifytest",
+          "url": "https://github.com/injectifytest"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1103087?s=40&v=4",
-          "name": "ndisidore",
-          "url": "https://github.com/ndisidore"
+          "avatar": "https://avatars.githubusercontent.com/u/49252733?s=40&v=4",
+          "name": "elementalsouls",
+          "url": "https://github.com/elementalsouls"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/10023615?s=40&v=4",
-          "name": "ghostwriternr",
-          "url": "https://github.com/ghostwriternr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/77928207?s=40&v=4",
-          "name": "mattzcarey",
-          "url": "https://github.com/mattzcarey"
-        }
-      ]
-    },
-    {
-      "title": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": "205,935",
-      "forks": "17,783",
-      "addStars": "1,695",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
-          "name": "mattpocock",
-          "url": "https://github.com/mattpocock"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/39256258?s=40&v=4",
-          "name": "gabimoncha",
-          "url": "https://github.com/gabimoncha"
-        }
-      ]
-    },
-    {
-      "title": "goauthentik/authentik",
-      "url": "https://github.com/goauthentik/authentik",
-      "description": "The authentication glue you need.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "22,791",
-      "forks": "1,757",
-      "addStars": "123",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1932513?s=40&v=4",
-          "name": "BeryJu",
-          "url": "https://github.com/BeryJu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18313093?s=40&v=4",
-          "name": "rissson",
-          "url": "https://github.com/rissson"
-        }
-      ]
-    },
-    {
-      "title": "huangruiteng/loopx",
-      "url": "https://github.com/huangruiteng/loopx",
-      "description": "Lightweight loop engineering state kernel for long-running AI agent teams. Agent-loop agnostic across Codex, Claude Code, and other coding agents, with durable goals, quota-aware auto-wake, executable todos, evidence logs, and verifiable handoffs.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "2,568",
-      "forks": "190",
-      "addStars": "326",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14976749?s=40&v=4",
-          "name": "huangruiteng",
-          "url": "https://github.com/huangruiteng"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17559402?s=40&v=4",
-          "name": "cocolord",
-          "url": "https://github.com/cocolord"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31875147?s=40&v=4",
-          "name": "ZaynJarvis",
-          "url": "https://github.com/ZaynJarvis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/291707971?s=40&v=4",
-          "name": "Hoey041",
-          "url": "https://github.com/Hoey041"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29456968?s=40&v=4",
-          "name": "Ray0907",
-          "url": "https://github.com/Ray0907"
-        }
-      ]
-    },
-    {
-      "title": "google/guava",
-      "url": "https://github.com/google/guava",
-      "description": "Google core libraries for Java",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "stars": "51,547",
-      "forks": "11,155",
-      "addStars": "9",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1703908?s=40&v=4",
-          "name": "cpovirk",
-          "url": "https://github.com/cpovirk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/101568?s=40&v=4",
-          "name": "cgdecker",
-          "url": "https://github.com/cgdecker"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2036304?s=40&v=4",
-          "name": "kluever",
-          "url": "https://github.com/kluever"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/544569?s=40&v=4",
-          "name": "lowasser",
-          "url": "https://github.com/lowasser"
-        }
-      ]
-    },
-    {
-      "title": "TapXWorld/ChinaTextbook",
-      "url": "https://github.com/TapXWorld/ChinaTextbook",
-      "description": "所有小初高、大学PDF教材。",
-      "language": "Roff",
-      "languageColor": "#ecdebe",
-      "stars": "76,901",
-      "forks": "17,382",
-      "addStars": "157",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3353541?s=40&v=4",
-          "name": "TapXWorld",
-          "url": "https://github.com/TapXWorld"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10050045?s=40&v=4",
-          "name": "keminshu",
-          "url": "https://github.com/keminshu"
-        }
-      ]
-    },
-    {
-      "title": "Significant-Gravitas/AutoGPT",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "185,847",
-      "forks": "46,048",
-      "addStars": "28",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12185583?s=40&v=4",
-          "name": "Pwuts",
-          "url": "https://github.com/Pwuts"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/76959103?s=40&v=4",
-          "name": "majdyz",
-          "url": "https://github.com/majdyz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/133978099?s=40&v=4",
-          "name": "Auto-GPT-Bot",
-          "url": "https://github.com/Auto-GPT-Bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8845353?s=40&v=4",
-          "name": "ntindle",
-          "url": "https://github.com/ntindle"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10382233?s=40&v=4",
-          "name": "Swiftyos",
-          "url": "https://github.com/Swiftyos"
-        }
-      ]
-    },
-    {
-      "title": "tirth8205/code-review-graph",
-      "url": "https://github.com/tirth8205/code-review-graph",
-      "description": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "28,800",
-      "forks": "2,670",
-      "addStars": "232",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68604113?s=40&v=4",
-          "name": "tirth8205",
-          "url": "https://github.com/tirth8205"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/91069374?s=40&v=4",
-          "name": "gzenz",
-          "url": "https://github.com/gzenz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44714368?s=40&v=4",
-          "name": "HsiangNianian",
-          "url": "https://github.com/HsiangNianian"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/171774615?s=40&v=4",
-          "name": "jaissebastian",
-          "url": "https://github.com/jaissebastian"
-        }
-      ]
-    },
-    {
-      "title": "esengine/DeepSeek-Reasonix",
-      "url": "https://github.com/esengine/DeepSeek-Reasonix",
-      "description": "DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — leave it running.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "32,055",
-      "forks": "2,070",
-      "addStars": "747",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32437197?s=40&v=4",
-          "name": "SivanCola",
-          "url": "https://github.com/SivanCola"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18465053?s=40&v=4",
-          "name": "esengine",
-          "url": "https://github.com/esengine"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8982044?s=40&v=4",
-          "name": "ttmouse",
-          "url": "https://github.com/ttmouse"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56394323?s=40&v=4",
-          "name": "lifu963",
-          "url": "https://github.com/lifu963"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
+          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+          "name": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
         }
       ]
     },
@@ -352,9 +42,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "267,719",
-      "forks": "23,918",
-      "addStars": "931",
+      "stars": "328,999",
+      "forks": "29,265",
+      "addStars": "809",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
@@ -377,22 +67,148 @@
           "url": "https://github.com/clkao"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/62661?s=40&v=4",
-          "name": "jjshanks",
-          "url": "https://github.com/jjshanks"
+          "avatar": "https://avatars.githubusercontent.com/u/19286898?s=40&v=4",
+          "name": "arimu1",
+          "url": "https://github.com/arimu1"
         }
       ]
     },
     {
-      "title": "firecrawl/pdf-inspector",
-      "url": "https://github.com/firecrawl/pdf-inspector",
-      "description": "Fast Rust library for PDF inspection, classification, and text extraction. Intelligently detects scanned vs text-based PDFs to enable smart routing decisions.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "11,976",
-      "forks": "802",
-      "addStars": "1,582",
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "67,451",
+      "forks": "6,215",
+      "addStars": "561",
       "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43330997?s=40&v=4",
+          "name": "yuh-yang",
+          "url": "https://github.com/yuh-yang"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/76622021?s=40&v=4",
+          "name": "AiMiDi",
+          "url": "https://github.com/AiMiDi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/76780961?s=40&v=4",
+          "name": "omerarslan0",
+          "url": "https://github.com/omerarslan0"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26110883?s=40&v=4",
+          "name": "hito0512",
+          "url": "https://github.com/hito0512"
+        }
+      ]
+    },
+    {
+      "title": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "72,530",
+      "forks": "9,511",
+      "addStars": "391",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/62287848?s=40&v=4",
+          "name": "jingyaogong",
+          "url": "https://github.com/jingyaogong"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/124225682?s=40&v=4",
+          "name": "iomgaa-ycz",
+          "url": "https://github.com/iomgaa-ycz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/142557582?s=40&v=4",
+          "name": "Linxiushen",
+          "url": "https://github.com/Linxiushen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70605804?s=40&v=4",
+          "name": "basil-k-aji-dev",
+          "url": "https://github.com/basil-k-aji-dev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16349082?s=40&v=4",
+          "name": "readlnh",
+          "url": "https://github.com/readlnh"
+        }
+      ]
+    },
+    {
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "20,159",
+      "forks": "2,295",
+      "addStars": "214",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1390709?s=40&v=4",
+          "name": "poteto",
+          "url": "https://github.com/poteto"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/257394719?s=40&v=4",
+          "name": "djiang-jq",
+          "url": "https://github.com/djiang-jq"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2145689?s=40&v=4",
+          "name": "minupalaniappan",
+          "url": "https://github.com/minupalaniappan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25622412?s=40&v=4",
+          "name": "ericzakariasson",
+          "url": "https://github.com/ericzakariasson"
+        }
+      ]
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "212,202",
+      "forks": "11,205",
+      "addStars": "717",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20311743?s=40&v=4",
+          "name": "nickscamara",
+          "url": "https://github.com/nickscamara"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66118807?s=40&v=4",
+          "name": "mogery",
+          "url": "https://github.com/mogery"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/150964962?s=40&v=4",
+          "name": "rafaelsideguide",
+          "url": "https://github.com/rafaelsideguide"
+        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/1450169?s=40&v=4",
           "name": "abimaelmartell",
@@ -402,6 +218,326 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "description": "The official NGINX Open Source repository.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "33,742",
+      "forks": "8,519",
+      "addStars": "131",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/201187?s=40&v=4",
+          "name": "mdounin",
+          "url": "https://github.com/mdounin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1236368?s=40&v=4",
+          "name": "arut",
+          "url": "https://github.com/arut"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11629712?s=40&v=4",
+          "name": "vl-homutov",
+          "url": "https://github.com/vl-homutov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2750827?s=40&v=4",
+          "name": "VBart",
+          "url": "https://github.com/VBart"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/105847909?s=40&v=4",
+          "name": "pluknet",
+          "url": "https://github.com/pluknet"
+        }
+      ]
+    },
+    {
+      "title": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "13,018",
+      "forks": "3,851",
+      "addStars": "111",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2566854?s=40&v=4",
+          "name": "ilya-lavrenov",
+          "url": "https://github.com/ilya-lavrenov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35459624?s=40&v=4",
+          "name": "rkazants",
+          "url": "https://github.com/rkazants"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4737252?s=40&v=4",
+          "name": "ilyachur",
+          "url": "https://github.com/ilyachur"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16835333?s=40&v=4",
+          "name": "mvafin",
+          "url": "https://github.com/mvafin"
+        }
+      ]
+    },
+    {
+      "title": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": "74,868",
+      "forks": "5,087",
+      "addStars": "499",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50469282?s=40&v=4",
+          "name": "cathrynlavery",
+          "url": "https://github.com/cathrynlavery"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+          "name": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
+          "name": "mvanhorn",
+          "url": "https://github.com/mvanhorn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "76,775",
+      "forks": "6,856",
+      "addStars": "519",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
+          "name": "mvanhorn",
+          "url": "https://github.com/mvanhorn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/517103?s=40&v=4",
+          "name": "tmchow",
+          "url": "https://github.com/tmchow"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/158724?s=40&v=4",
+          "name": "iliaal",
+          "url": "https://github.com/iliaal"
+        }
+      ]
+    },
+    {
+      "title": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "13,855",
+      "forks": "1,680",
+      "addStars": "293",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
+          "name": "JLXIA",
+          "url": "https://github.com/JLXIA"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4570265?s=40&v=4",
+          "name": "davideast",
+          "url": "https://github.com/davideast"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+          "name": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/201552351?s=40&v=4",
+          "name": "Emp1500",
+          "url": "https://github.com/Emp1500"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4770?s=40&v=4",
+          "name": "dalmaer",
+          "url": "https://github.com/dalmaer"
+        }
+      ]
+    },
+    {
+      "title": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": "8,493",
+      "forks": "671",
+      "addStars": "907",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/34001140?s=40&v=4",
+          "name": "mjmirza",
+          "url": "https://github.com/mjmirza"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+          "name": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17190925?s=40&v=4",
+          "name": "harpreetkbadhan",
+          "url": "https://github.com/harpreetkbadhan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14197992?s=40&v=4",
+          "name": "satanyakiv",
+          "url": "https://github.com/satanyakiv"
+        }
+      ]
+    },
+    {
+      "title": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "description": "The open-source agent for CI/CD reliability.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "16,371",
+      "forks": "2,199",
+      "addStars": "270",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33206282?s=40&v=4",
+          "name": "davincios",
+          "url": "https://github.com/davincios"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/85568177?s=40&v=4",
+          "name": "VaibhavUpreti",
+          "url": "https://github.com/VaibhavUpreti"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8139783?s=40&v=4",
+          "name": "muddlebee",
+          "url": "https://github.com/muddlebee"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5603242?s=40&v=4",
+          "name": "YauhenBichel",
+          "url": "https://github.com/YauhenBichel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ]
+    },
+    {
+      "title": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "79,841",
+      "forks": "5,901",
+      "addStars": "495",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25152247?s=40&v=4",
+          "name": "darkskygit",
+          "url": "https://github.com/darkskygit"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/584378?s=40&v=4",
+          "name": "pengx17",
+          "url": "https://github.com/pengx17"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/102217452?s=40&v=4",
+          "name": "JimmFly",
+          "url": "https://github.com/JimmFly"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13579374?s=40&v=4",
+          "name": "EYHN",
+          "url": "https://github.com/EYHN"
+        }
+      ]
+    },
+    {
+      "title": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "20,429",
+      "forks": "1,325",
+      "addStars": "664",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/87308195?s=40&v=4",
+          "name": "XiaoYouChR",
+          "url": "https://github.com/XiaoYouChR"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16017904?s=40&v=4",
+          "name": "i0ntempest",
+          "url": "https://github.com/i0ntempest"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/154665575?s=40&v=4",
+          "name": "Alpha-Qian",
+          "url": "https://github.com/Alpha-Qian"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/142714722?s=40&v=4",
+          "name": "LittleNightSong",
+          "url": "https://github.com/LittleNightSong"
+        }
+      ]
+    },
+    {
+      "title": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "18,060",
+      "forks": "2,564",
+      "addStars": "517",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/78066887?s=40&v=4",
+          "name": "zhouxiaoka",
+          "url": "https://github.com/zhouxiaoka"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
@@ -409,14 +545,19 @@
           "url": "https://github.com/cursoragent"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/630936?s=40&v=4",
-          "name": "rth",
-          "url": "https://github.com/rth"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2567118?s=40&v=4",
-          "name": "bryan",
-          "url": "https://github.com/bryan"
+          "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
+          "name": "codex",
+          "url": "https://github.com/codex"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/91076160?s=40&v=4",
+          "name": "YxYL6125",
+          "url": "https://github.com/YxYL6125"
         }
       ]
     }
